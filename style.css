@@ -2433,3 +2433,167 @@ footer p {
     white-space: normal;
   }
 }
+
+
+/* =========================================================
+   RECHTLICHE SEITEN (Impressum / Datenschutz)
+   ========================================================= */
+
+.legal-page {
+  min-height: 100vh;
+  padding: 140px 7vw 100px;
+  background: var(--cream);
+}
+
+.legal-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  background: var(--paper);
+  padding: 60px clamp(28px, 6vw, 80px);
+  border: 1px solid var(--line);
+}
+
+.legal-inner h1 {
+  font-size: clamp(52px, 6vw, 82px);
+  margin-bottom: 45px;
+}
+
+.legal-inner h2 {
+  font-size: 28px;
+  margin: 42px 0 14px;
+}
+
+.legal-inner h3 {
+  font-family: var(--serif);
+  font-size: 21px;
+  font-weight: 400;
+  margin: 26px 0 10px;
+}
+
+.legal-inner p,
+.legal-inner li {
+  color: var(--muted);
+  line-height: 1.85;
+}
+
+.legal-inner p {
+  margin-bottom: 14px;
+}
+
+.legal-inner ul {
+  margin: 0 0 18px 22px;
+}
+
+.legal-inner li {
+  margin-bottom: 7px;
+}
+
+.legal-inner strong {
+  color: var(--ink);
+}
+
+.legal-inner a {
+  color: var(--wood);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  word-break: break-word;
+}
+
+.legal-back {
+  display: inline-block;
+  margin-bottom: 35px;
+  color: var(--wood);
+  font-size: 13px;
+}
+
+.legal-inner .legal-back {
+  text-decoration: none;
+}
+
+.legal-toc {
+  margin: 0 0 10px;
+  padding: 22px 26px;
+  background: var(--cream);
+  border: 1px solid var(--line);
+}
+
+.legal-toc ol {
+  margin: 8px 0 0 20px;
+  columns: 2;
+  column-gap: 40px;
+}
+
+.legal-toc li {
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+
+.legal-stand {
+  margin-top: 45px;
+  font-size: 13px;
+}
+
+@media (max-width: 560px) {
+  .legal-page {
+    padding: 95px 5vw 70px;
+  }
+
+  .legal-inner {
+    padding: 38px 24px;
+  }
+
+  .legal-inner h2 {
+    font-size: 24px;
+  }
+
+  .legal-toc ol {
+    columns: 1;
+  }
+}
+
+
+/* =========================================================
+   GOOGLE MAPS – ERST NACH KLICK LADEN (Zwei-Klick-Lösung)
+   ========================================================= */
+
+.map-consent {
+  height: 100%;
+  min-height: inherit;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 18px;
+  padding: 40px clamp(24px, 4vw, 50px);
+  background: var(--cream-dark);
+  color: var(--muted);
+}
+
+.map-consent h3 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: 30px;
+  color: var(--ink);
+}
+
+.map-consent p {
+  max-width: 460px;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.map-consent p a {
+  color: var(--wood);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.map-consent .button {
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.map-consent .map-alt {
+  font-size: 13px;
+}
