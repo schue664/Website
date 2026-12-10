@@ -448,14 +448,25 @@
       </div>
 
 
-      <!-- Google Maps bleibt unverändert erhalten -->
-      <div class="map">
-        <iframe
-          src="https://www.google.com/maps?q=Engelsteig%203%2C%2087480%20Weitnau&output=embed"
-          loading="lazy"
-          title="Google Maps – schue-drechselkunst"
-          referrerpolicy="no-referrer-when-downgrade">
-        </iframe>
+      <!-- Google Maps: wird erst nach Klick geladen (Datenschutz, § 25 TDDDG / DSGVO) -->
+      <div class="map" id="map">
+        <div class="map-consent">
+          <h3>Karte anzeigen</h3>
+          <p>
+            Die Karte wird von Google Maps bereitgestellt. Erst wenn du auf
+            „Karte laden“ klickst, wird eine Verbindung zu Google hergestellt
+            und dabei u.&nbsp;a. deine IP-Adresse an Google übermittelt.
+            Mehr dazu in der <a href="datenschutz.html#google-maps">Datenschutzerklärung</a>.
+          </p>
+          <button type="button" class="button" id="map-load">
+            Karte laden <span>→</span>
+          </button>
+          <p class="map-alt">
+            Oder direkt
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Engelsteig+3%2C+87480+Weitnau"
+               target="_blank" rel="noopener">in Google Maps öffnen ↗</a>
+          </p>
+        </div>
       </div>
 
     </div>
